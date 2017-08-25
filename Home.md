@@ -1,0 +1,97 @@
+# Docs - Motorized Stage Version 1.0
+
+## How to use this stage ?
+
+ * Normal Mod
+ * Follow Me Mod
+ * Set-up Mod
+
+## Global
+
+![Template](https://github.com/EG-Julien/MotorizedStage/blob/master/Capture.PNG)
+
+On the pictures, we can see three different :
+ * The potentiometer
+ * LCD
+ * Buttons
+
+The potentiometer is used in Set-up Mod and Follow Me Mod in order to set-up the different position. Read Follow Me Mod and Set up Mod documentation for more information.
+
+The LCD can display some information about the current mod of the stage, current position of the cart etc ...
+
+The buttons are used to enter in different mods or to go to preset positions. The button named "S" is used to enter in set-up mod or while the cart is moving to go on a new position, to stop the traveling. Buttons 1 to 3 are used to set or go on positions 1 to 3. If the button 3 is pressed in the same time as the S's button the stage will enter in the follow me mod.
+
+_**Note : All mod can be exited with a press on S button.**_
+
+## Power Up
+
+Controls enable :
+ * ~~Potentiometer~~
+ * LCD
+ * ~~Buttons~~
+
+When you power up the module by simply connect the power supply (there is no switch button), it will immediately enter in calibration mod. This mod will put the cart at the position zero. While the cart is moving to the position 0 the LCD is displaying "Calibration ...". When the cart is at the position zero, a message is displayed by the LCD : "Position Homed !". After a second of delay you are now in the normal mod.
+
+## Normal Mod
+
+> This mod is used by default.
+
+Controls enable :
+ * ~~Potentiometer~~
+ * LCD
+ * Buttons
+
+In this mod you have access to three preset positions that you can change through the two others mod. When you will push the Button 1 (See reference on the picture above), the cart will go on the position 1. During the travel time of the cart you have an instant feedback of the current position and direction which is refreshed every 500 ms. Moreover you can't press any button during the travel time except the button S. When this button is pressed the current travel is immediately stopped.
+
+LCD Scheme :
+* "At fwd pos 0 rot" => Cart is in position **0** and **can't go** farther.
+* "At rev pos 17300" => Cart is in the **last** position and **can't go** farther.
+* "Dir:1 Pos: 9500" => Current **direction** is from the motor to the end of the stage, and **current position** is 9500 _(about the half of the stage)_.
+* _Line 2_ "1000  9250 17300" => Position 1 : 1000, Position 2 : 9250 and the third one is 17300 _(Preset position on power up)_
+
+## Follow Me Mod
+
+> Press button 3 and S simultaneously to enter in this mod while you're in normal mod.
+
+Controls enable :
+ * Potentiometer
+ * LCD
+ * Buttons
+
+In this mod the cart will follow the potentiometer position in live. You have an instant feedback of the current position of the cart ("CR" on the LCD screen) and the potentiometer ("R" on the LCD screen). This feedback is refreshed every 250ms. When you find a good position you can save it in one of the three preset position. To do it, you just have to press the button of the preset position you want to change by the new value. After that the LCD will display a confirmation message with the name of the preset position that was changed and it's new value.
+
+To exit this mod just press the S button. The LCD will freeze a second with the message that confirm you return into the normal mod.
+
+## Set up Mod _To be improved_
+
+> Press S button to enter in this mod while you're in normal mod.
+
+Controls enable :
+ * Potentiometer
+ * LCD
+ * Buttons
+
+This mod allows you to change the three preset position without move the cart. Just after the entrance in this mod the position 1 displayed by the LCD will blink _(Too fast ...)_ then you can change this value by rotate the potentiometer. While you find the value you wanted for this position just press S button to change the next value. When you're on the third value, press S button will let you exit this mod and enter in the normal mod (Again ...).
+
+## Errors 
+
+### Position Homed freeze
+
+> Error :
+
+Sometimes just after the calibration, the LCD freezes while displaying the position's homed message. 
+
+> Solution :
+
+Just unplug and plug again the power supply.
+
+### Follow Me Mod Blank LCD freeze
+
+> Error :
+
+Sometimes when you will enter in the Follow Me mod the LCD will be blank during a while. This is caused (most of the times) by the time needed for the motor to be sync. with the value of the potentiometer.
+
+> Solution :+1: 
+
+Just wait the motor to equals potentiometer's value. If this change nothing turn the potentiomemter in order to stress the system.
+
