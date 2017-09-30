@@ -154,7 +154,7 @@ _ Note : You'll need a 3D printer _
 
 ### Schematic :
 
-![Schematic](https://github.com/EG-Julien/MotorizedStage/blob/master/V1.1.svg)
+![Schematic](https://github.com/EG-Julien/MotorizedStage/raw/master/V1.1.svg)
 
 [Download](https://github.com/EG-Julien/MotorizedStage/blob/master/V1.1.svg) this schematic
 
