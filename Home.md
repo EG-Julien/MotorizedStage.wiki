@@ -1,4 +1,7 @@
-# Docs - Motorized Stage Version 1.0
+# This project is still under developpement !
+
+
+# Docs - Motorized Stage Version 1.1
 
 ## How to use this stage ?
 
@@ -73,6 +76,17 @@ Controls enable :
 
 This mod allows you to change the **three preset position without move the cart**. Just after the entrance in this mod the position 1 displayed by the LCD will **blink** _(Too fast ...)_ then you can **change** this value by **rotate** the potentiometer. When you have found the value you wanted for this position just press S button to **change the next value**. When you're on the third value, press S button will let you **exit** this mod and enter in the normal mod (Again ...).
 
+## Bluetooth Mod _Not implemented yet_
+
+> Press S while pressing button 2 in order to enter in this mod.
+
+Controls enable :
+ * ~Potentiometer~
+ * ~LCD~
+ * ~Buttons~
+
+This mod will enable the bluetooth module to connect the stage to a phone / computer or what ever you want. Thanks to [this](//) application you will be able to control the stage from any bluetooth devices.
+
 ## Errors 
 
 ### Position Homed freeze
@@ -130,13 +144,23 @@ int pos3 = 12659; // Preset position 3
 * 4 Buttons
 * 1 I2C LCD 2x16
 * 2 Limit Switch
-* A stepper Motor 
+* A stepper Motor (NEMA 17) 
 * A stage like [this](https://www.mcmaster.com/#catalog/123/1151/=18s754l)
 * A gimbal
+* A 5V Regulator (LM078)
+* 2 Resistors (a 1k one and a 2k ohms)
 
-_** Note : You'll need a 3D printer **_
+_ Note : You'll need a 3D printer _
 
-**Coming soon !**
+### Schematic :
+
+![Schematic](https://github.com/EG-Julien/MotorizedStage/blob/master/V1.1.svg)
+
+[Download](https://github.com/EG-Julien/MotorizedStage/blob/master/V1.1.svg) this schematic
+
+You just have to solder the components on a PCB card and upload the code ([here](https://github.com/EG-Julien/MotorizedStage/blob/master/Motor.c))
+
+[Download](https://github.com/EG-Julien/MotorizedStage/raw/master/PCB%20V1.1.zip) Gerber files
 
 ## Want to create it ? _ATMega328 Version_
 
