@@ -158,6 +158,8 @@ _ Note : You'll need a 3D printer _
 
 [Download](https://github.com/EG-Julien/MotorizedStage/raw/master/Schematic.PNG) this schematic
 
+**Note : Remove the Arduino UNO from the board before upload the code !**
+
 You just have to solder the components on a PCB card and upload the code ([here](https://github.com/EG-Julien/MotorizedStage/blob/master/Motor.c))
 
 [Download](https://github.com/EG-Julien/MotorizedStage/raw/master/PCB%20V1.1.zip) Gerber files
